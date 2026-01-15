@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --color-primary: #115E59;
+  --color-primary-light: #D1FAE5;
+  --color-accent: #B45309;
+  --color-accent-light: #FEF3C7;
+  --color-neutral-bg: #F8FAFC;
+  --color-neutral-border: #E2E8F0;
+}
+
+body {
+  @apply bg-white text-slate-900 antialiased;
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+/* Smooth transitions */
+* {
+  @apply transition-colors duration-200;
+}
+
+/* Make EdgeSpark auth UI match our styling */
+[data-edgespark-auth] {
+  --edgespark-auth-color-primary: #115E59;
+  --edgespark-auth-color-secondary: #64748B;
+  --edgespark-auth-color-border: #E2E8F0;
+  --edgespark-auth-color-bg: #ffffff;
+  --edgespark-auth-radius-card: 12px;
+  --edgespark-auth-radius-input: 8px;
+  --edgespark-auth-radius-button: 8px;
+}
